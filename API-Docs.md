@@ -4,7 +4,7 @@
 
 ![db-schema]
 
-[db-schema]: /images/TamrielRetreates.png
+[db-schema]: [/images/TamrielRetreates.png](https://github.com/Johney141/Tamriel-Retreats/blob/main/images/TamrielRetreates.png)
 
 
 ## API Documentation
