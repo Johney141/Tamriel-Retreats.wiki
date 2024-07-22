@@ -5,6 +5,7 @@
 ![db-schema]
 
 [db-schema]: ![TamrielRetreates](https://github.com/user-attachments/assets/4e5837cc-d593-4466-b225-6c131c3ba5ff)
+![TamrielRetreates](https://github.com/user-attachments/assets/8c9c1bab-7cd0-4ead-ae83-9a6a33a4ea58)
 
 ## API Documentation
 
